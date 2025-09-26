@@ -1,0 +1,12 @@
+Partlist
+
+Exported from rj11.brd at 9/26/25 10:15 AM
+
+EAGLE Version 9.6.2 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value          Package    Library  Position (mm)         Orientation
+
+J2       jp1            1X04_LOCK  SparkFun (12.8 18.22)          R180
+RJ11     43860-0003     43860-0003 _jc      (9 5.15)              R0
